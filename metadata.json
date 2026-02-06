@@ -1,0 +1,7 @@
+{
+  "name": "Maha E Setu Suvidha Kendra - Erandol",
+  "description": "Professional government services center portal for citizens of Erandol and Jalgaon District, providing Aadhar, PAN, Voter ID, and other digital services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
